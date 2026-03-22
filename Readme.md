@@ -226,10 +226,10 @@ Typical IoU scores:
 
 
 ```bibtex
-@software{,
-  title={},
-  author={},
-  year={},
-  url={}
+@software{Materials Data Segmentation Benchmark,
+  title={Context Determines Optimal Architecture in Materials Segmentation},
+  author={Lu, Mingjian and Tripathi, Pawan Kumar and Shteyn, Mark and Ganguly, Debargha and French, Roger H. and Chaudhary, Vipin and Wu, Yinghui},
+  year={2026},
+  url={https://openreview.net/forum?id=kYqWdpXCx8}
 }
 ```
